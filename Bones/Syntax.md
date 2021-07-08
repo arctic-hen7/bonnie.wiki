@@ -1,4 +1,4 @@
-This document describes the syntax of the Bones micro-language, which is used in the `.order` property in Bonnie configurations. This page won't give full Bonnie configuration examples, but just examples that can be put into `.order` in the Bones language. If you need a refresher on the basics of ordered subcommands, see [this page](./Getting Started with Bones.md).
+This document describes the syntax of the Bones micro-language, which is used in the `.order` property in Bonnie configurations. This page won't give full Bonnie configuration examples, but just examples that can be put into `.order` in the Bones language. If you need a refresher on the basics of ordered subcommands, see [this page](./Getting-Started-with-Bones).
 
 This document will use `first`, `second`, `third` etc. and assume that are all valid subcommands.
 
@@ -58,7 +58,7 @@ COMMAND {
 }
 ```
 
-Essentially, Bones calls commands and then uses operators to see if they match certain conditions, and then it takes further action accordingly. If no operator matches, the flow will abort and the last exit code will be returned by the Bonnie program. Operators are discussed in detail [here](./Operators.md).
+Essentially, Bones calls commands and then uses operators to see if they match certain conditions, and then it takes further action accordingly. If no operator matches, the flow will abort and the last exit code will be returned by the Bonnie program. Operators are discussed in detail [here](./Operators).
 
 ## Stability
 

@@ -16,7 +16,7 @@ Custom shells are specified using the `.shell` property under `.cmd`. Because `.
 
 Shells are specified slightly oddly in Bonnie, as arrays. This is because the way we're all used to of running commands, that is using spaces between 'words', is actually an invention of a shell! In reality, commands are composed of an executable and arguments to that executable. For flexibility, Rust (the language Bonnie is programmed in) and Bonnie replicate this pattern. This means that you don't have to enclose arguments to shells in quotation marks, in fact that can cause problems! The first element in the array is the name of the executable on your system (e.g. `bash`), and the rest are arguments to it.
 
-It should be noted that it is entirely optional to set shells, and is only really needed if there are specific features of a particular shell that you want to use. If you don't specify a shell for a command, the default shell will be used (which can be changed on a per-file basis, you can read more [here](./Changing the Default Shell.md)). If no file default is specified, the global Bonnie default will be used. Those are listed for different systems below.
+It should be noted that it is entirely optional to set shells, and is only really needed if there are specific features of a particular shell that you want to use. If you don't specify a shell for a command, the default shell will be used (which can be changed on a per-file basis, you can read more [here](./Changing-the-Default-Shell)). If no file default is specified, the global Bonnie default will be used. Those are listed for different systems below.
 
 To specify the location in the shell to insert the command into, use the `{COMMAND}` token. Do NOT put quotation marks around this, the entire command will be considered an executable, and you'll get an error like `couldn't find executable 'echo Test'`!
 
@@ -28,4 +28,4 @@ The default shells for Bonnie are listed below for different OSes:
 
 On any other OS, `sh -c {COMMAND}` will be used as the fallback. Please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new) if you'd like more/better defaults to be added for different OSes!
 
-**The default Bonnie shell on Windows is PowerShell, not CMD after v0.3.0!** However, before v0.3.0, it was `cmd`. See [here](./Changing the Default Shell.md) for how to change that on a per-file basis.
+**The default Bonnie shell on Windows is PowerShell, not CMD after v0.3.0!** However, before v0.3.0, it was `cmd`. See [here](./Changing-the-Default-Shell) for how to change that on a per-file basis.

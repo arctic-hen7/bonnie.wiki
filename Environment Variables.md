@@ -19,7 +19,7 @@ GREETING=Hello
 bonnie test Bonnie	# Hello Bonnie!
 ```
 
-The above example combines arguments and environment variables together so you can see the similarities in syntax. if you need a refresher on this syntax, see the page on [Arguments](./Arguments.md).
+The above example combines arguments and environment variables together so you can see the similarities in syntax. if you need a refresher on this syntax, see the page on [Arguments](./Arguments).
 
 Note that environment variable references must have the same name as the actual environment variables themselves. You can't reference `$GREETING` as `%greeting`.
 

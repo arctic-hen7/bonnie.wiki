@@ -1,4 +1,4 @@
-Hopefully, you now understand how to use Bones for powerful control flow in Bonnie! If you need a refresher, take a look at [this page](./Syntax.md). This page will describe how Bones operators work, and how you can use them for even greater control over execution flow in Bonnie!
+Hopefully, you now understand how to use Bones for powerful control flow in Bonnie! If you need a refresher, take a look at [this page](./Bones-Syntax). This page will describe how Bones operators work, and how you can use them for even greater control over execution flow in Bonnie!
 
 ## Success/Failure
 
