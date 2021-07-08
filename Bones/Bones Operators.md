@@ -22,10 +22,10 @@ The last two operators are really metaoperators, they allow you to combine multi
 
 Unions are denoted by writing multiple operators and separating them with `|`, with **no spaces**! Intersections use `+` instead.
 
-Right now (v0.3.0), unions and intersections can't yet be combined, though this may be introduced in future if there is demand. If you'd like to see this feature in a future release, please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new)!
+Right now (v0.3.0), unions and intersections can't yet be combined, though this may be introduced in future if there is demand. If you'd like to see this feature in a future release, please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new/choose)!
 
 Intersections may seem a little pointless in Bones, as a command will only ever return one exit code. This is true at the moment, though they've been introduced now to enable support for potentially more complex operators in future (hinting at possible output substring recognition).
 
 ## Last Note
 
-Bones is a complex system, and the Bonnie community is here to help if you have questions! Any questions related to new features or bugs should be opened as a [new issue](https://github.com/arctic-hen7/bonnie/issues/new), while any more general queries can be posted on [our Gitter community](https://gitter.im/bonnie-cli)!
+Bones is a complex system, and the Bonnie community is here to help if you have questions! Any questions related to new features or bugs should be opened as a [new issue](https://github.com/arctic-hen7/bonnie/issues/new/choose), while any more general queries can be posted on [our Gitter community](https://gitter.im/bonnie-cli)!

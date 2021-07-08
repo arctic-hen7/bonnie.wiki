@@ -26,6 +26,6 @@ The default shells for Bonnie are listed below for different OSes:
 - MacOS		`sh -c {COMMAND}`
 - Linux		`sh -c {COMMAND}`
 
-On any other OS, `sh -c {COMMAND}` will be used as the fallback. Please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new) if you'd like more/better defaults to be added for different OSes!
+On any other OS, `sh -c {COMMAND}` will be used as the fallback. Please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new/choose) if you'd like more/better defaults to be added for different OSes!
 
 **The default Bonnie shell on Windows is PowerShell, not CMD after v0.3.0!** However, before v0.3.0, it was `cmd`. See [here](./Changing-the-Default-Shell) for how to change that on a per-file basis.

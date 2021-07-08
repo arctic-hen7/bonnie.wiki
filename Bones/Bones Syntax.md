@@ -62,4 +62,4 @@ Essentially, Bones calls commands and then uses operators to see if they match c
 
 ## Stability
 
-Please note that Bones is a novel concept and very new. Though tested extensively, bugs are likely to pop up in certain edge cases, so please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new) is you find a bug! We'll get to fixing it as soon as possible to make Bones better for everyone!
+Please note that Bones is a novel concept and very new. Though tested extensively, bugs are likely to pop up in certain edge cases, so please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new/choose) is you find a bug! We'll get to fixing it as soon as possible to make Bones better for everyone!
