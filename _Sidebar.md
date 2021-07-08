@@ -7,7 +7,7 @@
 - [OS-Specific Commands](./OS-Specific-Commands)
 - [Custom Shells](./Custom-Shells)
 - [Changing the Default Shell](./Changing-the-Default-Shell)
-- [Bones](./Bones/Home)
+- [Bones](./Getting-Started-with-Bones)
 	- [Getting Started](./Getting-Started-with-Bones)
 	- [Syntax](./Bones-Syntax)
 	- [Operators](./Bones-Operators)

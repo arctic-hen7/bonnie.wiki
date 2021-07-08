@@ -18,8 +18,8 @@ GREETING=Hello
 ```
 
 ```
-bonnie test							# Parent
-bonnie test first					# First
+bonnie test					# Parent
+bonnie test first				# First
 bonnie test second Bonnie foo bar	# This is the second command, Bonnie. The message is 'foo bar' and the environment variable says 'Hello'.
 ```
 

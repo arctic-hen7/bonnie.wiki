@@ -13,8 +13,8 @@ test = [
 
 ```
 bonnie test	# 1
-			# 2
-			# 3
+		# 2
+		# 3
 ```
 
 That example mostly speaks for itself. Wherever you can define a traditional string command, you can define that command as an array of commands instead if you want.
