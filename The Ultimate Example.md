@@ -1,7 +1,7 @@
 This page doesn't tell you anything new, but it instead provides a code dump of the most complex example used to test Bonnie. This will only run properly on Linux due to shell specificity, but it can be helpful to give some perspective to Bonnie's features and capabilities!
 
 ```toml
-version = "0.3.0"
+version = "0.3.1"
 env_files = ["src/.env"]
 default_env.generic = ["sh", "-c", "{COMMAND}"]
 default_env.targets.linux = ["bash", "-c", "{COMMAND}"]
@@ -9,7 +9,7 @@ default_env.targets.linux = ["bash", "-c", "{COMMAND}"]
 [scripts]
 basic.subcommands.test.cmd.generic = "exit 5"
 basic.subcommands.test.cmd.targets.linux.exec = [
-    "echo %SHORTGREETING %% && exit 0",
+    "echo %SHORTGREETING %%",
     "echo %name && exit 1"
 ]
 basic.subcommands.test.env_vars = ["SHORTGREETING"]

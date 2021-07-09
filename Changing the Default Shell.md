@@ -23,4 +23,6 @@ default_shell.targets.linux = [ "sh", "-c", "{COMMAND}" ]
 
 The above example uses the global defaults that will be used if you don't specify any default shells. These are automatic unless you specify `default_shell` **in any way**, then `.generic` will be used (or the universal value, if you use simple syntax).
 
-Please note that the default shell on Windows is Windows PowerShell since v0.3.0. This can be changed on a per-file basis by setting the Windows default shell to `[ "cmd", "/C", "{COMMAND}" ]`.
+Note that the default shell can specify delimiters just as normal shells can. The default for any given default shell will be ` && `. You can read more about that [here](./Custom-Shells).
+
+Please note that the default shell on Windows is Windows PowerShell since v0.3.1. This can be changed on a per-file basis by setting the Windows default shell to `[ "cmd", "/C", "{COMMAND}" ]`.

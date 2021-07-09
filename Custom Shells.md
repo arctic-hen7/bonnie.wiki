@@ -1,7 +1,7 @@
 In addition to being able to specify different commands on different operating systems, Bonnie also allows the specification of custom shells to execute commands in (e.g. `sh`, `bash`, `cmd`, `powershell`).
 
 ```toml
-version = "0.3.0"
+version = "0.3.1"
 
 [scripts]
 test.cmd.exec = "echo Test"
@@ -20,12 +20,20 @@ It should be noted that it is entirely optional to set shells, and is only reall
 
 To specify the location in the shell to insert the command into, use the `{COMMAND}` token. Do NOT put quotation marks around this, the entire command will be considered an executable, and you'll get an error like `couldn't find executable 'echo Test'`!
 
+In [multistage commands](./Multistage-Commands), stages are chained together using a delimiter like ` && `, which can be specified for a shell using the following syntax:
+
+```toml
+{ parts = [ "sh", "-c", "{COMMAND}" ], delimiter = " || " }
+```
+
+The above example would change the behavior of the shell in question so that multistage commands would execute in series, and the next stage would run only if the previous one fails (that's what ` || ` means in `sh`). **If a delimiter is not specified, ` && ` will be used**, except in the Windows PowerShell default, which uses ` ; `.
+
 The default shells for Bonnie are listed below for different OSes:
 
-- Windows	`powershell -command {COMMAND}`
-- MacOS		`sh -c {COMMAND}`
-- Linux		`sh -c {COMMAND}`
+- Windows `powershell -command {COMMAND}` (delimiter ` ; `)
+- MacOS `sh -c {COMMAND}` (delimiter ` && `)
+- Linux `sh -c {COMMAND}` (delimiter ` && `)
 
-On any other OS, `sh -c {COMMAND}` will be used as the fallback. Please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new/choose) if you'd like more/better defaults to be added for different OSes!
+On any other OS, `sh -c {COMMAND}` will be used as the fallback (with delimiter ` && `). Please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new/choose) if you'd like more/better defaults to be added for different OSes!
 
 **The default Bonnie shell on Windows is PowerShell, not CMD after v0.3.0!** However, before v0.3.0, it was `cmd`. See [here](./Changing-the-Default-Shell) for how to change that on a per-file basis.

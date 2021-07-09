@@ -18,11 +18,11 @@ The opposite is the `None` operator, which has no real purpose for anything what
 
 ## Unions and Intersections
 
-The last two operators are really metaoperators, they allow you to combine multiple other operators in certain ways to achieve a more complex desired outcome. Their names come from set theory/ The first is a *union*, which is like saying *or*. An intersection says *and*.
+The last two operators are really metaoperators, they allow you to combine multiple other operators in certain ways to achieve a more complex desired outcome. Their names come from set theory/ The first is a _union_, which is like saying _or_. An intersection says _and_.
 
 Unions are denoted by writing multiple operators and separating them with `|`, with **no spaces**! Intersections use `+` instead.
 
-Right now (v0.3.0), unions and intersections can't yet be combined, though this may be introduced in future if there is demand. If you'd like to see this feature in a future release, please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new/choose)!
+Right now (v0.3.1), unions and intersections can't yet be combined, though this may be introduced in future if there is demand. If you'd like to see this feature in a future release, please [open an issue](https://github.com/arctic-hen7/bonnie/issues/new/choose)!
 
 Intersections may seem a little pointless in Bones, as a command will only ever return one exit code. This is true at the moment, though they've been introduced now to enable support for potentially more complex operators in future (hinting at possible output substring recognition).
 

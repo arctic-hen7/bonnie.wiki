@@ -21,7 +21,7 @@ If you want to use a file other than `bonnie.toml` to configure Bonnie, you can 
 2. Paste the following code in, ignoring what's already in there.
 
 ```toml
-version = "0.3.0"
+version = "0.3.1"
 
 [scripts]
 test = "echo Test"
@@ -32,7 +32,7 @@ Now try running `bonnie test` in the same folder. You should see `Test` printed 
 
 Let's break down what we've just set up. First, we define the version of Bonnie that this file is configured for with the top-level `version` key. This is mandatory in all Bonnie files after v0.2.0, and it helps to ensure compatibility between configuration files and the different versions of Bonnie people may have on their computers.
 
-Then, we define `[scripts]`. This is called a *table* in TOML, which is very similar to an object in JSON. This is also mandatory in all Bonnie files. Then, we define two scripts, `test` and `foobar`. They both use the simplest Bonnie syntax possible, just key-value definition. They map an *alias* to a longer command, in this case `test` to `echo Test`. This may not seem too useful yet, but it becomes incredibly powerful when you've got build commands like `cargo watch -w ../../../ -x "run --example test"` that you're running very often! With Bonnie, you could alias that as `example-test` and run `bonnie example-test` to execute that command!
+Then, we define `[scripts]`. This is called a _table_ in TOML, which is very similar to an object in JSON. This is also mandatory in all Bonnie files. Then, we define two scripts, `test` and `foobar`. They both use the simplest Bonnie syntax possible, just key-value definition. They map an _alias_ to a longer command, in this case `test` to `echo Test`. This may not seem too useful yet, but it becomes incredibly powerful when you've got build commands like `cargo watch -w ../../../ -x "run --example test"` that you're running very often! With Bonnie, you could alias that as `example-test` and run `bonnie example-test` to execute that command!
 
 ## Onward!
 

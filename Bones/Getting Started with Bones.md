@@ -1,9 +1,9 @@
-*Bones* is the command execution runtime of Bonnie. That means it's responsible for executing commands and managing what happens afterward. *Bones* is also the name of the micro-language that can be used to specify control flow in Bonnie *ordered commands*. This section of the wiki explains how Bones works and how you can use ordered subcommands to create extremely powerful, automatic, and cross-platform workflows.
+_Bones_ is the command execution runtime of Bonnie. That means it's responsible for executing commands and managing what happens afterward. _Bones_ is also the name of the micro-language that can be used to specify control flow in Bonnie _ordered commands_. This section of the wiki explains how Bones works and how you can use ordered subcommands to create extremely powerful, automatic, and cross-platform workflows.
 
 This page covers the basics of ordered subcommands, and won't go into the Bones language in depth. For now, just follow along and leave the language itself alone, we'll get to that!
 
 ```toml
-version = "0.3.0"
+version = "0.3.1"
 
 [scripts]
 test.subcommands.first = "exit 0"
@@ -30,4 +30,4 @@ Ordered subcommands are set up the moment the `.order` property is defined, and 
 
 That last one is particularly important. We would have to define `test.args`, defining `test.subcommands.first.args` would throw an error because we have `test.order` defined.
 
-The `.order` property itself must be a string, usually a multiline one. In TOML, those are defined with three quotation marks at either end, as in the above example. Inside those is placed a Bones *directive*, which is written in what is basically a miniature scripting language. The next section will explain how this language works!
+The `.order` property itself must be a string, usually a multiline one. In TOML, those are defined with three quotation marks at either end, as in the above example. Inside those is placed a Bones _directive_, which is written in what is basically a miniature scripting language. The next section will explain how this language works!
