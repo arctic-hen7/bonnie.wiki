@@ -13,4 +13,5 @@
 	- [Operators](./Bones-Operators)
 - [Caching](./Caching)
 - [Templates](./Templates)
+- [Debug Mode](./Debug-Mode)
 - [The Ultimate Example](./The-Ultimate-Example)
