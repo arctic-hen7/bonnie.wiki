@@ -2,6 +2,7 @@
 - [Getting Started](./Getting-Started)
 - [Arguments](./Arguments)
 - [Environment Variables](./Environment-Variables)
+- [Documentation](./Documentation)
 - [Multistage Commands](./Multistage-Commands)
 - [Subcommands](./Subcommands)
 - [OS-Specific Commands](./OS-Specific-Commands)
