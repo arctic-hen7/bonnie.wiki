@@ -3,7 +3,7 @@ _Bones_ is the command execution runtime of Bonnie. That means it's responsible 
 This page covers the basics of ordered subcommands, and won't go into the Bones language in depth. For now, just follow along and leave the language itself alone, we'll get to that!
 
 ```toml
-version = "0.3.1"
+version = "0.3.2"
 
 [scripts]
 test.subcommands.first = "exit 0"

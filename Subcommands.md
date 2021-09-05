@@ -1,7 +1,7 @@
 Bonnie has full support for infinitely nestable subcommands, which can take their own arguments and operate entirely like normal subcommands. This page will handle _unordered subcommands_, as opposed to _ordered subcommands_ (see [Getting Started with Bones](./Getting-Started-with-Bones)).
 
 ```toml
-version = "0.3.1"
+version = "0.3.2"
 env_vars = [ ".env" ]
 
 [scripts]

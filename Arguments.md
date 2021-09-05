@@ -5,7 +5,7 @@ There are two main types of argument interpolation (fancy word for insertion) in
 ## Specific Argument Interpolation
 
 ```toml
-version = "0.3.1"
+version = "0.3.2"
 
 [scripts]
 test.cmd = "echo \"Greetings, %name!\""
@@ -31,7 +31,7 @@ The `%arg` in `%arg1` has been replaced with the value of `arg`, and `%arg1` won
 ## Generic Argument Interpolation
 
 ```toml
-version = "0.3.1"
+version = "0.3.2"
 
 [scripts]
 test = "echo %%"
@@ -46,7 +46,7 @@ There are many cases where you may want to insert _all_ given arguments in one p
 A real-life use-case of this is with a command like `docker-compose`, which can take a file of environment variables that will be inserted into its configuration. If you're have to write `--env-file .env` before every invocation of `docker-compose`, you're going to get pretty tired of that. With Bonnie, you can define a command like this to do the work for you!
 
 ```toml
-version = "0.3.1"
+version = "0.3.2"
 
 [scripts]
 dc = "docker-compose --env-file .env %%"
@@ -58,10 +58,10 @@ There may be some instances though where you need to type `%%` but you don't wan
 
 ## Working Together
 
-You can easily use both specific and generic argument interpolation in the same command from Bonnie v0.3.1. All arguments after the named ones will be inserted at `%%`.
+You can easily use both specific and generic argument interpolation in the same command from Bonnie v0.3.0. All arguments after the named ones will be inserted at `%%`.
 
 ```toml
-version = "0.3.1"
+version = "0.3.2"
 
 [scripts]
 test.cmd = "echo \"Hello there %name! The message says: '%%'. Also, \\%%.\""

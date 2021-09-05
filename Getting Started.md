@@ -21,7 +21,7 @@ If you want to use a file other than `bonnie.toml` to configure Bonnie, you can 
 2. Paste the following code in, ignoring what's already in there.
 
 ```toml
-version = "0.3.1"
+version = "0.3.2"
 
 [scripts]
 test = "echo Test"

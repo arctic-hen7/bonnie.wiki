@@ -1,7 +1,7 @@
 One of Bonnie's most useful features is its cross-platform abilities. A single Bonnie alias can run **different commands on different operating systems**. That means you can fearlessly share one configuration between multiple collaborators on different OSes with the confidence that everything will work for everyone!
 
 ```toml
-version = "0.3.1"
+version = "0.3.2"
 
 [scripts]
 test.generic = "echo Fallback"

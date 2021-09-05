@@ -1,7 +1,7 @@
 Just as you can interpolate (insert) arguments into Bonnie commands, you can do the same with environment variables. Bonnie also supports loading environment variable files like `.env` directly.
 
 ```toml
-version = "0.3.1"
+version = "0.3.2"
 env_files = [ ".env" ]
 
 [scripts]
