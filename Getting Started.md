@@ -2,6 +2,8 @@ Getting started with Bonnie is designed to be as painless as possible, and this 
 
 ## Installation
 
+If you have `cargo` (Rust's package manager), you can skip this and install Bonnie with `cargo install bonnie`. Then run `bonnie -v` to get the version you're running to make sure everything works. Otherwise, read on.
+
 1. Go to the [releases page](https://github.com/arctic-hen7/bonnie/releases).
 2. Click on the executable file you want for your operating system (Windows, MacOS, Linux, and musl are supported by default). If the executable you want isn't there, you can clone the entire project to your local machine with `git clone https://github.com/arctic-hen7/bonnie.git` and run `cargo build --release && mv target/release/bonnie ./bonnie` (you'll need Rust installed, follow [this](https://www.rust-lang.org/tools/install) guide for that). This will build Bonnie for your operating system and give you the executable in the root of the project. Then, continue with the steps below!
 3. Once you have the executable file, move it to somewhere from which you can easily access it. On Linux, this would probably be `/usr/local/bin` or similar. This process should be the same as installing any other CLI tool.
